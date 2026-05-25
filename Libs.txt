@@ -1,0 +1,6 @@
+libssl-dev
+zlib1g-dev
+libcurl4-openssl-dev(opt)
+libexpat1-dev(opt)
+gettext(opt)
+openssh-client(opt)
